@@ -1,3 +1,4 @@
+import os
 import streamlit as st
 import pandas as pd
 from database import get_engine
@@ -5,6 +6,9 @@ from sqlalchemy import text
 
 
 def show_tickets():
+    read_only = os.getenv("DEMO_MODE", "false").lower() == "true"
+    if read_only:
+        st.info("Public demo: ticket modifications are disabled.")
     st.title("🎫 Ticket Management")
     st.caption("Create, assign, track and manage IT support tickets.")
 
@@ -120,7 +124,7 @@ def show_tickets():
                 format_func=lambda x: employee_options[x]
             )
 
-            assign_clicked = st.form_submit_button("Assign Ticket")
+            assign_clicked = st.form_submit_button(disabled=read_only, label="Assign Ticket")
 
  
         if assign_clicked:
@@ -187,7 +191,7 @@ def show_tickets():
             ["Open", "In Progress", "Resolved"]
         )
 
-        submitted = st.form_submit_button(
+        submitted = st.form_submit_button(disabled=read_only, label=
             "Create Ticket"
         )
 
@@ -260,7 +264,7 @@ def show_tickets():
             "Choose New Status",
             ["Open", "In Progress", "Resolved", "Closed"]
         )
-        if st.button("Update Ticket"):
+        if st.button("Update Ticket", disabled=read_only):
             try:
                 with get_engine().begin() as connection:
 
@@ -400,7 +404,7 @@ def show_tickets():
                 "I confirm that I want to archive this ticket."
             )
 
-            archive_clicked = st.form_submit_button(
+            archive_clicked = st.form_submit_button(disabled=read_only, label=
                 "📦 Archive Selected Ticket"
             )
 
@@ -472,7 +476,7 @@ def show_tickets():
                 format_func=lambda x: f"#{x} - {ticket_options[x]}"
             )
 
-            restore_clicked = st.form_submit_button(
+            restore_clicked = st.form_submit_button(disabled=read_only, label=
                 "♻️ Restore Selected Ticket"
             )
 
