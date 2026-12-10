@@ -1,84 +1,70 @@
-
 # BusinessOps360
-### Enterprise Operations & IT Service Management Dashboard
 
-BusinessOps360 is a portfolio project designed to help organizations monitor IT support tickets, business applications, employees, and operational performance through an interactive dashboard.
+### Enterprise Operations & IT Service Management Platform
 
-The project demonstrates how database management, business analytics, and IT service management can support operational decision-making.
+BusinessOps360 is an interactive enterprise operations platform built to centralize IT service management, SLA monitoring, employee information, and business intelligence reporting.
 
-## Technologies Used
+## Key Features
+
+- Executive dashboard with operational KPIs
+- Ticket creation, assignment and status management
+- Ticket history, archiving and restoration
+- SLA monitoring and escalation alerts
+- Employee and business application directories
+- Interactive search and filtering
+- Operational analytics and reporting
+- Downloadable CSV reports
+- Professional enterprise interface
+
+## Technology Stack
+
 - Python
+- Streamlit
 - PostgreSQL
 - SQLAlchemy
-- Streamlit
 - Pandas
 - SQL
+- Git and GitHub
 
-## Features
+## System Architecture
 
-### 1. Executive Operations Dashboard
-- Key performance indicators for tickets, applications, and employees
-- Ticket status and priority analysis
-- Interactive dashboard visualizations
+Streamlit UI → Modular Application Views → SQLAlchemy → PostgreSQL
 
-### 2. IT Ticket Management
-- Create new support tickets
-- View and filter existing tickets
-- Monitor ticket status and priority
-- Ticket assignment interface (database update verification in progress)
+## Skills Demonstrated
 
-### 3. SLA Monitoring
-- Track ticket deadlines
-- Identify overdue and approaching deadlines
-- Monitor tickets requiring escalation
-
-### 4. Operational Reporting
-- Analyze IT service desk activity
-- Generate CSV reports
-- Support data-driven operational decisions
-
-## Database Design
-The application uses three core PostgreSQL tables:
-
-- employees
-- applications
-- tickets
-
-SQLAlchemy connects the Streamlit application to PostgreSQL.
-
-## Project Status
-**In Development**
-
-The core dashboard, ticket creation interface, SLA monitoring, and reporting features have been implemented.
-
-Additional work includes assignment verification, ticket resolution workflows, employee and application management, and deployment.
-
-## Future Improvements
-- Ticket assignment history
-- Ticket resolution and status updates
-- Employee and application management pages
-- Additional operational analytics
-- Cloud deployment
-
-## Author
-Aditi
-
-GitHub: https://github.com/aditi263
+- Business Analysis
+- Business Intelligence
+- Operational Analytics
+- IT Service Management
+- Database Management
+- KPI Development
+- Data Visualization
+- SLA Management
+- SQL and Python
 
 ## Application Screenshots
 
-### Executive Operations Dashboard
-![Executive Operations Dashboard](Screenshots/executive-dashboard.png)
-
-### SLA Monitoring
-![SLA Monitoring](Screenshots/sla-monitoring.png)
-
-### SLA Compliance and Escalation
-![SLA Compliance](Screenshots/sla-compliance.png)
+### Executive Dashboard
+![Dashboard](Screenshots/executive-dashboard.png)
 
 ### Ticket Management
-![Ticket Management](Screenshots/ticket-management.png)
+![Tickets](Screenshots/ticket-management.png)
 
-### Employee and Application Search
-![Employee and Application Search](Screenshots/employee-application-search.png)
+### SLA Monitoring
+![SLA](Screenshots/sla-monitoring.png)
 
+### Employees and Applications
+![Employees](Screenshots/employee-application-search.png)
+
+## Project Status
+
+Core application implemented and running locally.
+Cloud deployment pending.
+
+## Author
+
+Aditi
+
+- GitHub: https://github.com/aditi263
+- LinkedIn: https://www.linkedin.com/in/aditi1629/
+- Portfolio: https://aditi263.github.io/aditi-portfolio/
