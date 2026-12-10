@@ -16,3 +16,20 @@ __pycache__/
 
 # Mac system files
 .DS_Store
+# Environment and credentials
+.env
+.env.*
+!.env.example
+.venv/
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Application backups
+app_backup*.py
+*.bak
+
+# macOS files
+.DS_Store
