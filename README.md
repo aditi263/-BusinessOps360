@@ -68,3 +68,19 @@ Aditi
 - GitHub: https://github.com/aditi263
 - LinkedIn: https://www.linkedin.com/in/aditi1629/
 - Portfolio: https://aditi263.github.io/aditi-portfolio/
+
+## Live Application
+
+[Launch BusinessOps360](https://business-ops360.streamlit.app)
+
+The application is deployed on Streamlit Community Cloud
+with a Neon PostgreSQL database.
+
+The public demo uses synthetic enterprise data and
+provides read-only access to operational dashboards,
+ticket management, SLA monitoring, employee records,
+and reports.
+
+Full ticket management functionality is available
+in the local development version.
+
