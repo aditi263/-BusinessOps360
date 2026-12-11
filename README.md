@@ -56,6 +56,10 @@ Streamlit UI → Modular Application Views → SQLAlchemy → PostgreSQL
 ### Employees and Applications
 ![Employees](Screenshots/employee-application-search.png)
 
+### Reports
+
+![Reports](Screenshots/reports.png)
+
 ## Project Status
 
 Core application implemented and running locally.
